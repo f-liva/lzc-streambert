@@ -1,0 +1,14 @@
+application:
+  routes:
+    - /=http://streambert.cloud.lazycat.app.streambert.lzcapp:3000
+  subdomain: streambert
+
+services:
+  streambert:
+    image: docker.io/fliva/lzc-streambert:1.0.0
+    binds:
+      - /lzcapp/var/data:/data
+    environment:
+      - PORT=3000
+      - TMDB_API_KEY=
+      - NODE_ENV=production

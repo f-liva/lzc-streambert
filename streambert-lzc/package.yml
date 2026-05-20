@@ -1,0 +1,24 @@
+package: cloud.lazycat.app.streambert
+version: 1.0.0
+name: StreamBert Web
+description: Web-based streaming for movies, TV series and anime
+author: Federico Liva
+license: MIT
+homepage: https://github.com/f-liva/lzc-streambert
+
+locales:
+  en-US:
+    name: StreamBert Web
+    description: Web-based streaming for movies, TV series and anime
+  it-IT:
+    name: StreamBert Web
+    description: Streaming web per film, serie TV e anime
+  zh-CN:
+    name: StreamBert Web
+    description: 基于Web的电影、电视剧和动漫流媒体
+
+permissions:
+  required:
+    - net.internet
+  optional:
+    - net.lan
