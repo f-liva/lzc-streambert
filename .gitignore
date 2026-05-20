@@ -1,0 +1,8 @@
+node_modules/
+*.lpk
+.DS_Store
+*.bak
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
