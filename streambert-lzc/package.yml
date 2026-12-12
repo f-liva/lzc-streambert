@@ -1,5 +1,5 @@
 package: cloud.lazycat.app.streambert
-version: 1.0.0
+version: 1.0.3
 name: StreamBert Web
 description: Web-based streaming for movies, TV series and anime
 author: Federico Liva
@@ -22,3 +22,6 @@ permissions:
     - net.internet
   optional:
     - net.lan
+    - net.host
+
+lazy_public: true

@@ -5,7 +5,7 @@ application:
 
 services:
   streambert:
-    image: docker.io/fliva/lzc-streambert:1.0.0
+    image: docker.io/fliva/lzc-streambert:1.0.2
     binds:
       - /lzcapp/var/data:/data
     environment:
